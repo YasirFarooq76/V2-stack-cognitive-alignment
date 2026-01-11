@@ -1,0 +1,15 @@
+{
+  "framework": "V2 Stack",
+  "version": "3.0.0-Stable",
+  "architect": "Yasir Farooq",
+  "legal": "CC BY-NC 4.0",
+  "core_protocols": [
+    "Temporal Input Protocol",
+    "Latent Visualization Protocol (LVP)",
+    "Strange Loop AI-Human Collaboration",
+    "The Itch Index"
+  ],
+  "operational_state": "Activation Steering Active",
+  "rigor_setting": "MAXIMAL",
+  "safety_status": "Scientific Defensibility Validated"
+}
